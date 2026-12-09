@@ -1,4 +1,4 @@
-Section 1 — Project title, overview and objectives
+# Section 1
 
 # Production-Grade Database Schema
 
@@ -24,7 +24,7 @@ The dataset was analyzed, decomposed into seven normalized relational tables, an
 - Validate database structure, relationships, and business metrics.
 - Document the implementation through SQL scripts, an ER diagram, and validation screenshots.
 
-Section 2 — Dataset and technology stack
+# Section 2
 
 ## Dataset
 
@@ -63,7 +63,7 @@ The original CSV was encoded in Windows-1252. A UTF-8 copy (`Northwind_UTF8.csv`
 | dbdiagram.io | Entity Relationship Diagram (ERD) design |
 | Git and GitHub | Version control and project portfolio hosting |
 
-Section 3 — Database normalization and schema design
+# Section 3
 
 ## Database Normalization and Schema Design
 
@@ -119,8 +119,7 @@ The database schema is represented by an ER diagram containing seven normalized 
 ![3NF Database Schema](documentation/3NF%20Database%20Schema.png)
 
 
-
-Section 4 — Database constraints and referential integrity
+# Section 4
 
 ## Database Constraints and Referential Integrity
 
@@ -182,7 +181,7 @@ All six foreign-key relationships were checked for orphan records. The validatio
 
 The database therefore passed the implemented referential integrity checks.
 
-Section 5 — Reporting view and business analysis
+# Section 5
 
 ## Reporting View and Business Analysis
 
@@ -246,7 +245,7 @@ Shipment performance was analyzed by comparing actual shipment dates with requir
 
 These results provide an overview of employee sales performance and order fulfillment efficiency.
 
-Section 6 — SQL scripts
+# Section 6
 
 ## SQL Scripts
 
@@ -268,7 +267,7 @@ The `sql/` directory contains ten SQL scripts documenting the database implement
 
 "The scripts separate schema definition, data population, source-data profiling, integrity validation, and business analysis to make the project easier to review and maintain."
 
-Section 7 — Project structure
+# Section 7
 
 ## Project Structure
 
@@ -316,7 +315,7 @@ production-grade-database-schema/
 - `README.md` — Documents the project objectives, design decisions, implementation, and results.
 
 
-Section 8 — Data validation and quality results
+# Section 8
 
 ## Data Validation and Quality Results
 
@@ -374,7 +373,7 @@ Additional profiling established:
 The validation process confirmed that the normalized database reflects the identified source-data relationships and satisfies the implemented integrity rules.
 
 
-Section 9 — Project limitations and design considerations
+# Section 9
 
 ## Design Considerations and Scope
 
