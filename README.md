@@ -1,6 +1,6 @@
 # Section 1
 
-# Production-Grade Database Schema
+# Project title: Production-Grade Database Schema
 
 ## Project Overview
 
