@@ -305,6 +305,7 @@ production-grade-database-schema/
 │   └── 10_analyze_business_metrics.sql
 │   └── 11_populate_normalized_tables.sql
 │
+├── .gitignore
 └── README.md
 ```
 
