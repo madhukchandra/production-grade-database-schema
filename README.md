@@ -306,6 +306,7 @@ production-grade-database-schema/
 │   └── 11_populate_normalized_tables.sql
 │
 ├── .gitignore
+│
 └── README.md
 ```
 
