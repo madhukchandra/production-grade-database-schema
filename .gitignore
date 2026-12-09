@@ -1,0 +1,20 @@
+
+# macOS
+.DS_Store
+
+# Visual Studio Code
+.vscode/
+
+# PostgreSQL local files
+*.dump
+*.backup
+
+# Temporary and log files
+*.log
+*.tmp
+*.swp
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
