@@ -303,6 +303,7 @@ production-grade-database-schema/
 │   ├── 08_analyze_functional_dependencies.sql
 │   ├── 09_validate_referential_integrity.sql
 │   └── 10_analyze_business_metrics.sql
+│   └── 11_populate_normalized_tables.sql
 │
 └── README.md
 ```
